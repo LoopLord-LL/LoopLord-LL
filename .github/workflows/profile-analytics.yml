@@ -26,7 +26,7 @@ jobs:
         env:
           PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
         run: python3 scripts/profile_analytics.py
-      - name: Publish only the two aggregate SVGs
+      - name: Publish aggregate SVGs and refresh their README URLs
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -35,4 +35,19 @@ jobs:
           git add -- assets/github-stats.svg assets/top-languages.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh aggregate profile analytics'
+          export SNAPSHOT="$(git rev-parse HEAD)"
+          python3 - <<'PY'
+          import os, pathlib, re
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          for name in ("github-stats", "top-languages"):
+              pattern = r'https://raw\.githubusercontent\.com/LoopLord-LL/LoopLord-LL/[^/"\s]+/assets/' + name + r'\.svg(?:\?[^"\s]*)?'
+              url = "https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/" + os.environ["SNAPSHOT"] + "/assets/" + name + ".svg"
+              text, n = re.subn(pattern, url, text)
+              if n != 1:
+                  raise SystemExit("Unexpected analytics image reference")
+          p.write_text(text, encoding="utf-8")
+          PY
+          git add -- README.md
+          git commit -m 'Refresh analytics image references'
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
