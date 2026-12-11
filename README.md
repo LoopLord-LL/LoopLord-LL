@@ -1,20 +1,96 @@
-About Me:
-I’m Irakli, a Computer Science student who enjoys creating responsive and modern web applications. My main focus is frontend development,
-but I also explore broader software engineering concepts. I like working on real projects, experimenting with new technologies, and constantly
-sharpening my coding skills.
-
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/irakli.bukulovi.35) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irakli-bukulovi-4326102b0/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:iraklibukulovi5@gmail.com) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)   ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=LoopLord-LL&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=LoopLord-LL&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=LoopLord-LL&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+<p align="center"><img src="assets/header.svg" width="100%" alt="LoopLord — Build / Break / Fix / Repeat" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=2100&amp;color=7DCFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Turning+ideas+into+reality;It+works+on+my+machine.;One+more+feature+won%27t+hurt.;Trust+me%2C+I%27m+a+developer." alt="Animated developer messages" /></p>
+<p align="center">Georgia · Software Developer · CS Student</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=LoopLord-LL&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 01. About me
+
+Hey, I'm **Irakli**, a Computer Science student and developer who enjoys turning ideas into working software.
+
+```ts
+const me = {
+  name: "Irakli",
+  location: "Georgia",
+  interests: [
+    "Mobile Development",
+    "Web Development",
+    "Backend Systems",
+    "Artificial Intelligence"
+  ],
+  workflow: "Code + AI + Curiosity",
+  coffee: Infinity,
+  openTabs: 42,
+  bugs: "Undocumented features",
+  sleep: undefined
+};
+// TODO: fix sleep schedule
+```
+
+---
+
+## 02. Tech arsenal
+
+*Collecting technologies like Pokémon.*
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py&amp;theme=dark" alt="ts · js · py" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+
+**Frontend & mobile**
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,sass,vite&amp;theme=dark" alt="react · html · css · tailwind · sass · vite" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&amp;logo=expo&amp;logoColor=white" alt="Expo" />
+
+**Backend & databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql,sqlite&amp;theme=dark" alt="nodejs · supabase · postgres · mysql · sqlite" /> <img src="https://img.shields.io/badge/REST_API-53618A?style=for-the-badge&amp;logo=openapiinitiative&amp;logoColor=white" alt="REST API" />
+
+**Development & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,npm,gradle,androidstudio,powershell,vscode,linux,cloudflare&amp;theme=dark" alt="git · github · githubactions · docker · npm · gradle · androidstudio · powershell · vscode · linux · cloudflare" /> <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&amp;logo=ffmpeg&amp;logoColor=white" alt="FFmpeg" />
+
+---
+
+## 03. My digital toolkit
+
+*The usual suspects.*
+
+<p align="center"><img src="assets/toolkit.svg" width="100%" alt="OpenAI Codex · Claude Code · Google Antigravity" /></p>
+
+---
+
+## 04. GitHub analytics
+
+*Numbers that make me look productive.*
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LoopLord-LL&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LoopLord-LL&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
+</p>
+<p align="center"><img width="80%" src="https://streak-stats.demolab.com?user=LoopLord-LL&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" /></p>
+
+---
+
+## 05. Contribution arcade
+
+*Finally, something useful eating my commits.*
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/output/pacman-contribution-graph.svg" />
+</picture>
+</p>
+
+---
+
+## 06. Find me on the internet
+
+<p align="center">
+<a href="https://www.linkedin.com/in/irakli-bukulovi-4326102b0/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.facebook.com/irakli.bukulovi.35"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
+<a href="mailto:iraklibukulovi5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Build, debug, question life choices. Thanks for stopping by." /></p>
