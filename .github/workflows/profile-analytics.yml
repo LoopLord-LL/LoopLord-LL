@@ -1,0 +1,38 @@
+name: Update Profile Analytics
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-analytics.yml'
+      - 'scripts/profile_analytics.py'
+permissions:
+  contents: write
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout public profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Generate aggregate cards
+        env:
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: python3 scripts/profile_analytics.py
+      - name: Publish only the two aggregate SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/github-stats.svg assets/top-languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh aggregate profile analytics'
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
