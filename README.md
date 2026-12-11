@@ -64,8 +64,8 @@ const me = {
 *Numbers that make me look productive.*
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=LoopLord-LL&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LoopLord-LL&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
+  <img width="49%" src="assets/github-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="assets/top-languages.svg" alt="Most used languages" />
 </p>
 <p align="center"><img width="80%" src="https://streak-stats.demolab.com?user=LoopLord-LL&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" /></p>
 
