@@ -64,8 +64,8 @@ const me = {
 *Numbers that make me look productive.*
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/af54e4ab6bb6276ccfb9c6075e9eb348f1a2aa09/assets/github-stats.svg" alt="GitHub stats" />
-  <img width="49%" src="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/af54e4ab6bb6276ccfb9c6075e9eb348f1a2aa09/assets/top-languages.svg" alt="Most used languages" />
+  <img width="49%" src="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/9a03605a79280fa0019e1b0ed7eb2bb8d9c487c2/assets/github-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="https://raw.githubusercontent.com/LoopLord-LL/LoopLord-LL/9a03605a79280fa0019e1b0ed7eb2bb8d9c487c2/assets/top-languages.svg" alt="Most used languages" />
 </p>
 <p align="center"><img width="80%" src="https://streak-stats.demolab.com?user=LoopLord-LL&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" /></p>
 
